@@ -1,15 +1,15 @@
 class Setu < Formula
   desc "Runs every worktree's app and workers side by side, each at its own local URL"
   homepage "https://github.com/mukulchugh/setu"
-  version "0.1.18"
+  version "0.1.19"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mukulchugh/setu/releases/download/v0.1.18/setu-aarch64-apple-darwin.tar.xz"
-      sha256 "c83adf57916ae6ffd1912212fd73d11f01b90e8139e592ac8470c03d46b0a478"
+      url "https://github.com/mukulchugh/setu/releases/download/v0.1.19/setu-aarch64-apple-darwin.tar.xz"
+      sha256 "ebf11bd4c577d22b3197efd3f0490ef7f6697aa7f7bcc45a8f78af6b73b6ac00"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mukulchugh/setu/releases/download/v0.1.18/setu-x86_64-apple-darwin.tar.xz"
-      sha256 "d0efabe3f3af165fd10f22c76cc5a2e331a982ec855bfe6a5d8f8a6dd8f410e5"
+      url "https://github.com/mukulchugh/setu/releases/download/v0.1.19/setu-x86_64-apple-darwin.tar.xz"
+      sha256 "f76eca314714acf020095bdd6880f803c6c7f86d17758aaebb103ad039d6010d"
     end
   end
   license "MIT"
